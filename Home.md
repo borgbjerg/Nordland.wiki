@@ -1,1 +1,1 @@
-Welcome to the Nordland wiki!
+Velkommen til [[Nordland]] wiki!
